@@ -1,0 +1,41 @@
+[
+  {
+    "heading": "Search Engines",
+    "links": [
+      {
+        "link_name": "Google",
+        "link_value": "https://www.google.com"
+      },
+      {
+        "link_name": "Bing",
+        "link_value": "https://www.bing.com"
+      }
+    ]
+  },
+  {
+    "heading": "Social Media",
+    "links": [
+      {
+        "link_name": "Facebook",
+        "link_value": "https://www.facebook.com"
+      },
+      {
+        "link_name": "Twitter",
+        "link_value": "https://www.twitter.com"
+      }
+    ]
+  },
+  {
+    "heading": "News",
+    "links": [
+      {
+        "link_name": "BBC",
+        "link_value": "https://www.bbc.com"
+      },
+      {
+        "link_name": "CNN",
+        "link_value": "https://www.cnn.com"
+      }
+    ]
+  }
+]
