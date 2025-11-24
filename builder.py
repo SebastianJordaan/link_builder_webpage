@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify, Response
-from flask_api import status
+##from flask_api import status
 import json
 
 app = Flask(__name__)
@@ -86,20 +86,21 @@ def generate_html(data):
     return html_content
 
 
-@app.route('/generate', methods=['POST'])
+@app.route('/generatehtml', methods=['POST'])
 def generate():
     try:
-        data = request.get_json(force=True)
+        data = request.get_json()
     except Exception:
-        return jsonify({"error": "Invalid JSON"}), status.HTTP_400_BAD_REQUEST
+        return jsonify({"error": "Invalid JSON"})##, status.HTTP_400_BAD_REQUEST
 
     valid, error = validate_schema(data)
     if not valid:
-        return jsonify({"error": error}), status.HTTP_400_BAD_REQUEST
+        return jsonify({"error": error})##, status.HTTP_400_BAD_REQUEST
 
     html_output = generate_html(data)
     return Response(html_output, mimetype='text/html')
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # app.run(debug=True)
+    app.run(host='0.0.0.0', port=5000, debug=True) # Enable debug mode for development
